@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets/
+local/
+build/
+out/
+*.log
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
