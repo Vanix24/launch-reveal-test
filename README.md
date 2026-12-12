@@ -1,5 +1,12 @@
 # Launch & Reveal Lite
 
-Isolated prototype. Implementation has not started. See GitHub issue #1 for the first task.
+An isolated Roblox Studio grey-box. Issue #1 establishes the test place and review workflow.
 
-All implementation belongs on issue branches and requires Claude review and owner playtest before the owner merges. No existing games, purchases or unapproved installs.
+| Path | Purpose |
+|---|---|
+| `src/server/Greybox.server.luau` | Copy into a Script named Greybox in ServerScriptService |
+| [docs/studio.md](docs/studio.md) | Rebuild, verify, and test the place manually |
+| [docs/review.md](docs/review.md) | Ownership, labels, review, and merge |
+| `.github/` | Issue and PR templates |
+
+Git is the source of truth. The local test place is **Launch & Reveal Lite**, saved as `local/Launch & Reveal Lite.rbxlx`. Local place files and QA output are ignored.
