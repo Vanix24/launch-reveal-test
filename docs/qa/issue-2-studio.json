@@ -1,0 +1,19 @@
+{
+  "place": "Launch & Reveal Lite",
+  "placeId": 0,
+  "universeId": 0,
+  "solo": {
+    "p95Ms": 18.06,
+    "touch": true,
+    "quality": "Level01",
+    "reveal": "Prize earned: Copper Token",
+    "shown": true,
+    "operation": 4,
+    "frames": 100,
+    "resolution": "667, 375"
+  },
+  "soloOutput": "",
+  "studioSpecOutput": "PrizeSession PASS: weights, bounds, invalid input, cooldown, independent grants, replay and reconnect",
+  "twoClientStudioOutput": "ISSUE2_TWO_CLIENT true {\"farRejected\":true,\"clientWarnings\":0,\"recipientOnly\":true,\"afterCooldown\":[2,\"Silver Token\"],\"first\":[1,\"Copper Token\"],\"rejoinClient\":true,\"second\":[1,\"Copper Token\"],\"disconnect\":true,\"spamRejected\":true,\"replayRejected\":true,\"sameStudioUserId\":false,\"status\":\"PASS\",\"disabledRejected\":true,\"malformedRejected\":true,\"serverWarnings\":0}",
+  "notes": "The replacement Studio client used a different synthetic user ID. The session spec used the same user ID to verify same-server reconnect and replay behavior. The mobile capture shows a separate successful roll from the timed sample."
+}
